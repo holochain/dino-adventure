@@ -9,14 +9,14 @@ members = ["dnas/*/zomes/coordinator/*", "dnas/*/zomes/integrity/*"]
 resolver = "2"
 
 [workspace.dependencies]
-holochain = { version = "0.7.1", default-features = false, features = [
+holochain = { version = "0.7.2-rc.0", default-features = false, features = [
     "encryption",
     "wasmer-sys-cranelift",
 ] }
-hdi = "=0.8.1"
-hdk = "=0.7.1"
-holochain_client = "0.9.1"
-holochain_types = "0.7.1"
+hdi = "=0.8.2-rc.0"
+hdk = "=0.7.2-rc.0"
+holochain_client = "0.9.2-rc.0"
+holochain_types = "0.7.2-rc.0"
 holochain_trace = "0.7.0"
 holochain_serialized_bytes = "*"
 
